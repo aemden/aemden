@@ -1,4 +1,4 @@
-# aemden 👋
+# Aidan Emden 👋
 Computer Science student at **George Mason University**.  
 Interested in **Software Engineering**, **Data Engineering**, and **Analytics / Data Science** — building practical projects that turn messy data into useful systems.
 
