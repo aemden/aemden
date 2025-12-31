@@ -15,14 +15,14 @@ A data project that collects job postings and analyzes skill demand by role fami
 - Transform and classify postings into role families
 - Queryable tables for trends and insights (skills, titles, locations, etc.)
 
-**Tech:** Python, SQL, DuckDB (and whatever orchestration/packaging you’re using)
+**Tech:** Python, SQL, DuckDB
 
 > Repo: `https://github.com/aemden/job-skill-radar`
 
 ## 🧰 Tech Stack
 **Languages:** Python, Java, SQL, C  
 **Also comfortable with:** Git, Linux, Bash  
-**Data:** DuckDB, PostgreSQL (recommended), data modeling  
+**Data:** DuckDB, PostgreSQL, data modeling  
 
 ## 📌 What I value in projects
 - Clear problem statement + measurable outcome
